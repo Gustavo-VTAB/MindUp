@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary">#FF000000</color>
+    <color name="primary_dark">#FFFFFFFF</color>
+    <color name="primary_text">#FFFFFFFF</color>
+    <color name="secondary_text">#FFFFFFFF</color>
+    <color name="white"></color>
+    <color name="input_background"></color>
+    <color name="icon_background"></color>
+    <color name="error"></color>
+    <color name="received_message_background"></color>
+    <color name="sos_light_message_background"></color>
+    <color name="sos_medium_message_background"></color>
+    <color name="sos_hard_message_background"></color>
+</resources>
